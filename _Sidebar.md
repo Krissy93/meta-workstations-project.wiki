@@ -1,5 +1,5 @@
 ## General Info <br>
-### [About MEGURU](https://github.com/Krissy93/meta-workstations-project/wiki/About-MEGURU)<br>
+### [About MEGURU](https://github.com/Krissy93/meta-workstations-project/wiki)<br>
 ### [About Meta-Workstations](https://github.com/Krissy93/meta-workstations-project/wiki/About-Meta-Workstations)
 ***
 ## How does MEGURU works? <br>
